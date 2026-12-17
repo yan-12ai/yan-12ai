@@ -22,6 +22,9 @@
 </picture>
 
 <p align="center">
+  <a href="https://yan-12ai.github.io/typaws/"><img src="assets/card-typaws.png" alt="Typaws: a Windows desk pet that types and clicks along with you. Rewritten from Electron to native Rust, from 130 MB of memory down to 7 MB. Rust, Win32 API, resvg, Inno Setup." width="99%"></a>
+</p>
+<p align="center">
   <a href="https://github.com/yan-12ai/haven-chat"><img src="assets/card-haven.png" alt="Haven Chat: a chat app for renters in Pune. React, TypeScript, Tailwind, Vitest." width="49%"></a>
   <a href="https://github.com/yan-12ai/build-estimate"><img src="assets/card-build.png" alt="BuildEstimate: a cost estimator for building projects. Next.js, TypeScript, PostgreSQL, Drizzle." width="49%"></a>
 </p>
